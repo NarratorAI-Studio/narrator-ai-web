@@ -14,9 +14,17 @@ The repository does not include model inference, video generation, wallet, or or
 
 Companion backend repository: [NarratorAI-Studio/narrator-ai-web-backend](https://github.com/NarratorAI-Studio/narrator-ai-web-backend).
 
-## Demo
+## Official Website and API Access
 
-A public demo is available at <https://app.jieshuo.cn/>.
+This project supports self-hosting and integration with
+the official NarratorAI API for script generation,
+intelligent video editing, and video composition.
+
+- Official Website: https://jieshuo.cn/
+- API Documentation: https://docs.jieshuo.cn/
+- Request an API Key: https://jieshuo.cn/contact
+
+The source code is open source. API access requires separate activation.
 
 ## Screenshots
 

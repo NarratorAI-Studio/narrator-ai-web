@@ -14,9 +14,16 @@
 
 配套后端仓库：[NarratorAI-Studio/narrator-ai-web-backend](https://github.com/NarratorAI-Studio/narrator-ai-web-backend)。
 
-## 在线演示
+## 官网与 API 接入
 
-公开演示站：<https://app.jieshuo.cn/>。
+本项目支持自行部署。完成前后端部署及配置后，
+可通过解说大师官方 API 使用文案生成、智能剪辑及视频合成等功能。
+
+- 官方网站：https://jieshuo.cn/
+- API 接入文档：https://docs.jieshuo.cn/
+- 申请 API Key：https://jieshuo.cn/contact
+
+本项目代码开源，API 服务需单独开通。
 
 ## 页面截图
 
